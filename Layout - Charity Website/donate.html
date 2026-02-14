@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- navBar -->
+    <nav>
+        <a href="index.html"><img class="navLogo" src="image/navLogo.png" alt=""></a>
+
+        <!-- navLinks -->
+        <div class="navLink">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="causes.html">Causes</a>
+            <a href="donate.html"><u>Donate</u></a>
+            <a href="contact.html">Contact</a>
+            <a href="donate.html"><img class="donateNow" src="image/donateNow.png" alt=""></a>
+        </div>
+
+    </nav>
+    <br><br>
+
+    <!-- Donate-->
+
+    <div class="difference">
+        <h2>Make a Difference Today</h2><br>
+
+        <p>Your generous donation will help us continue our mission to support communities in need. Choose an amount
+            below or enter a custom amount to <br> make a secure donation.</p>
+
+        <br>
+        <h3>Donor Information</h3>
+        <br>
+
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="email" placeholder="Email">
+        <input type="text" id="address" placeholder="Address">
+
+
+        <h3>Select Donation Amount</h3>
+
+        <br>
+        <div class="amountFlx">
+            <p class="amount"><b>₹500</b></p>
+            <p class="amount"><b>₹1000</b></p>
+        </div>
+
+        <div class="amountFlx">
+            <p class="amount"><b>₹2000</b></p>
+            <p class="amount"><b>Custom</b></p>
+        </div>
+    </div>
+
+    <div class="donatesecureFlx">
+
+        <div>
+
+            <div class="selectFlx">
+                <p>Select a Cause</p>
+                <img class="arrow" src="image/arrow.png" alt="">
+            </div>
+
+            <div class="select1">
+                <p class="selectFlxselect">Healthcare for children</p>
+                <p class="selectFlxselect">Education for children</p>
+                <p class="selectFlxselect">Poverty Relief</p>
+                <p class="selectFlxselect">Environmental regrowth</p>
+            </div>
+
+        </div>
+        <div>
+            <a href="donatesecurely.html"><img class="donatesecure" src="image/donatesecure.png" alt=""></a>
+            <p class="donation">Your donation is safe with us. We use secure payment processing.</p>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+    <!-- footer -->
+
+    <footer>
+
+        <div class="foots">
+            <p>About Us</p>
+            <p>Our Programs</p>
+            <p>Volunteer</p>
+            <p>Donate</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="SocialFlx">
+            <img src="image/fb.png" alt="fb">
+            <img src="image/twit.png" alt="twit">
+            <img src="image/insta.png" alt="insta">
+            <img src="image/linkedIn.png" alt="in">
+        </div>
+
+        <div class="copyRights">
+            <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+        // donatePage
+
+        document.getElementById("name").addEventListener("focus", function () {
+            this.value = "ABISHEK"
+        });
+
+        document.getElementById("email").addEventListener("focus", function () {
+            this.value = "abishek123@gmail.com"
+        });
+
+        document.getElementById("address").addEventListener("focus", function () {
+            this.value = "102,4th corner ,main road,kilambakkam,chennai-600009"
+        });
+
+    </script>
+
+    <!-- amount Script -->
+    <script>
+        const amounts = document.querySelectorAll(".amount");
+
+        amounts.forEach(btn => {
+            btn.addEventListener("click", () => {
+
+                // remove active from all
+                amounts.forEach(a => a.classList.remove("active"));
+
+                // add to clicked
+                btn.classList.add("active");
+
+            });
+        });
+    </script>
+
+    <script>
+        // elements
+        const arrow = document.querySelector(".arrow");
+        const dropdown = document.querySelector(".select1");
+        const title = document.querySelector(".selectFlx p");
+        const options = document.querySelectorAll(".selectFlxselect");
+
+        // initially hide
+        dropdown.style.display = "none";
+
+
+        // open / close dropdown
+        arrow.addEventListener("click", () => {
+            dropdown.style.display =
+                dropdown.style.display === "block" ? "none" : "block";
+        });
+
+
+        // select option
+        options.forEach(option => {
+            option.addEventListener("click", () => {
+                title.textContent = option.textContent;
+                dropdown.style.display = "none";
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
+</h2>

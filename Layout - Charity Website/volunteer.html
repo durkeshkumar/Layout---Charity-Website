@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>volunteer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- navBar -->
+    <nav>
+        <a href="index.html"><img class="navLogo" src="image/navLogo.png" alt=""></a>
+
+        <!-- navLinks -->
+        <div class="navLink">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="causes.html">Causes</a>
+            <a href="donate.html">Donate</a>
+            <a href="contact.html"><u>Contact</u></a>
+            <a href="donate.html"><img class="donateNow" src="image/donateNow.png" alt=""></a>
+        </div>
+
+    </nav>
+
+    <!-- volunteer-->
+
+    <img class="secureImg" src="image/volunteer1.png" alt="">
+
+    <div class="volunteer">
+        <h2>Volunteer Program Introduction</h2><br>
+
+        <p>At HopeHands Foundation, volunteers are the heart of everything we do. Whether you have time, skills, or
+            simply a kind heart, your contribution can <br> help us reach more lives and create lasting impact.</p>
+    </div>
+
+    <img class="secureImg" src="image/volunteer2.png" alt="">
+
+    <div class="volunteer1">
+
+        <h2>Ways You Can Help</h2>
+
+        <img src="image/volunteer3.png" alt="">
+
+        <h2>Join Our Volunteer Community</h2>
+
+    </div>
+
+    <!-- input -->
+
+    <div class="community">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="text" id="email" placeholder="Email Address">
+        <input type="text" id="address" placeholder="Phone Number">
+    </div>
+    <div id="interest" class="selectFlxvolunteer">
+        <p>Area of Interest</p>
+        <img class="arrow" src="image/arrow.png" alt="">
+    </div>
+    <br>
+    <div id="availablity" class="selectFlxvolunteer">
+        <p>Availability</p>
+        <img class="arrow" src="image/arrow.png" alt="">
+    </div>
+    <br><br><br>
+
+    <h3 id="become" class="become">Become a Volunteer</h3>
+
+    <p class="respect">We respect your time and privacy. Our team will contact you soon.</p>
+
+
+    <!-- footer -->
+
+    <footer>
+
+        <div class="foots">
+            <p>About Us</p>
+            <p>Our Programs</p>
+            <p>Volunteer</p>
+            <p>Donate</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="SocialFlx">
+            <img src="image/fb.png" alt="fb">
+            <img src="image/twit.png" alt="twit">
+            <img src="image/insta.png" alt="insta">
+            <img src="image/linkedIn.png" alt="in">
+        </div>
+
+        <div class="copyRights">
+            <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+        // donatePage
+
+        document.getElementById("name").addEventListener("focus", function () {
+            this.value = "GAYATHIRI S"
+        });
+
+        document.getElementById("email").addEventListener("focus", function () {
+            this.value = "gayu@123gmail.com"
+        });
+
+        document.getElementById("address").addEventListener("focus", function () {
+            this.value = "9360465756"
+        });
+
+        // interest
+        document.getElementById("interest").addEventListener("click", function () {
+            this.querySelector("p").textContent = "Health for children";
+        });
+
+        // availability
+        document.getElementById("availablity").addEventListener("click", function () {
+            this.querySelector("p").textContent = "Weekends";
+            document.getElementById("become").textContent = "You Added Our Team";
+        });
+
+    </script>
+</body>
+
+</html>
+</h2>
